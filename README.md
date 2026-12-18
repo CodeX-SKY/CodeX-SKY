@@ -8,10 +8,10 @@
   <img src="https://komarev.com/ghpvc/?username=codex-sky&label=Profile%20views&color=0e75b6&style=flat" alt="codex-sky" />
 </p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)][portfolio]
-[![Email](https://img.shields.io/badge/Email-work.skyfall%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=0e75b6)][email]
-[![Telegram](https://img.shields.io/badge/Telegram-@abu4x-161B22?style=for-the-badge&logo=telegram&logoColor=0e75b6)][telegram]
-[![Instagram](https://img.shields.io/badge/Instagram-@codex.sky-161B22?style=for-the-badge&logo=instagram&logoColor=0e75b6)][instagram]
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0e75b6?style=flat&logo=googlechrome&logoColor=white)][portfolio]
+[![Email](https://img.shields.io/badge/Email-work.skyfall%40gmail.com-161B22?style=flat&logo=gmail&logoColor=0e75b6)][email]
+[![Telegram](https://img.shields.io/badge/Telegram-@abu4x-161B22?style=flat&logo=telegram&logoColor=0e75b6)][telegram]
+[![Instagram](https://img.shields.io/badge/Instagram-@codex.sky-161B22?style=flat&logo=instagram&logoColor=0e75b6)][instagram]
 
 </div>
 
@@ -71,19 +71,19 @@ Now, I'm **starting fresh**—back at the keyboard with a clear mind and the sam
 
      2. FREEZE QILINGAN LINKLAR (Kerak bo'lganda nusxalab tepaga qo'shing):
         - Phone:
-          [![Phone](https://img.shields.io/badge/Phone-+998_XX_XXX_XX_XX-161B22?style=for-the-badge&logo=whatsapp&logoColor=0e75b6)][phone]
+          [![Phone](https://img.shields.io/badge/Phone-+998_XX_XXX_XX_XX-161B22?style=flat&logo=whatsapp&logoColor=0e75b6)][phone]
           [phone]: tel:+998XXXXXXXXX
 
         - Telegram Channel:
-          [![TG Channel](https://img.shields.io/badge/TG_Channel-@your_channel-161B22?style=for-the-badge&logo=telegram&logoColor=0e75b6)][tg_channel]
+          [![TG Channel](https://img.shields.io/badge/TG_Channel-@your_channel-161B22?style=flat&logo=telegram&logoColor=0e75b6)][tg_channel]
           [tg_channel]: https://t.me/your_channel
 
         - Instagram Channel:
-          [![IG Channel](https://img.shields.io/badge/IG_Channel-@your_channel-161B22?style=for-the-badge&logo=instagram&logoColor=0e75b6)][ig_channel]
+          [![IG Channel](https://img.shields.io/badge/IG_Channel-@your_channel-161B22?style=flat&logo=instagram&logoColor=0e75b6)][ig_channel]
           [ig_channel]: https://instagram.com/your_channel
 
         - LinkedIn:
-          [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abduxoliq-161B22?style=for-the-badge&logo=linkedin&logoColor=0e75b6)][linkedin]
+          [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abduxoliq-161B22?style=flat&logo=linkedin&logoColor=0e75b6)][linkedin]
           [linkedin]: https://linkedin.com/in/your-username
 
      3. TAJRIBA YILI:
@@ -98,4 +98,4 @@ Now, I'm **starting fresh**—back at the keyboard with a clear mind and the sam
 [portfolio]: https://codex-sky.github.io/Portfolio/
 [email]: mailto:work.skyfall@gmail.com
 [telegram]: https://t.me/abu4x
-[instagram]: https://instagram.com/codex.sky
+[instagram]: https://instagram.com/07zrv
