@@ -2,16 +2,16 @@
 
 # Abduxoliq
 
-**Full Stack, Mobile (Android & iOS) & Desktop (Windows & Linux) Developer**
+**Full Stack • Mobile (Android & iOS) • Desktop (Windows & Linux)**
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=codex-sky&label=Profile%20views&color=0e75b6&style=flat" alt="codex-sky" />
 </p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codex--sky.github.io-0e75b6?style=flat-square&logo=safari&logoColor=white)](https://codex-sky.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email-work.skyfall%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=white)](mailto:work.skyfall@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-@abu4x-161B22?style=flat-square&logo=telegram&logoColor=0e75b6)](https://t.me/abu4x)
-[![Instagram](https://img.shields.io/badge/Instagram-@codex.sky-161B22?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/codex.sky)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white)][portfolio]
+[![Email](https://img.shields.io/badge/Email-work.skyfall%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=0e75b6)][email]
+[![Telegram](https://img.shields.io/badge/Telegram-@abu4x-161B22?style=for-the-badge&logo=telegram&logoColor=0e75b6)][telegram]
+[![Instagram](https://img.shields.io/badge/Instagram-@codex.sky-161B22?style=for-the-badge&logo=instagram&logoColor=0e75b6)][instagram]
 
 </div>
 
@@ -19,45 +19,30 @@
 
 ### About Me
 
-I've been writing code since **2021** — **5+ years** of turning rough ideas into software people actually use.
+I've been writing code since **2021** — **5+ years** of building software across **Web**, **Mobile (Android & iOS)**, and **Desktop (Windows & Linux)**.
 
-Between **2021 and 2023**, I cut my teeth as a Full Stack Web Developer. Since then, my curiosity pushed me beyond the browser: today I build across **Web**, **Mobile (Android & iOS)**, and **Desktop (Windows & Linux)**.
+Between **2021 and 2023**, I worked intensively as a **Full Stack Web Developer**, learning how real products are designed, shipped, and maintained. After that, life threw some heavy chapters my way, which forced me to step back from GitHub and leave my public repositories quiet for a while.
 
-I care deeply about the craft. Whether it's a fast interface, a reliable backend, or a native desktop tool, I like knowing how every piece fits together—and I'm happiest when I'm building something from scratch and making it feel right.
+Now, I'm **starting fresh**—back at the keyboard with a clear mind and the same hunger to build things that actually matter. I care about clean architecture, solid engineering, and software that feels effortless to use.
 
-- **Portfolio:** [codex-sky.github.io/Portfolio](https://codex-sky.github.io/Portfolio/)
-- **Reach me:** [work.skyfall@gmail.com](mailto:work.skyfall@gmail.com)
-
----
-
-### Tech Stack
-
-**Web & Frontend**  
-![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6)
-![Sass](https://img.shields.io/badge/Sass-161B22?style=flat-square&logo=sass&logoColor=CC6699)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwind-css&logoColor=38B2AC)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=7952B3)
-![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Vue.js](https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vue.js&logoColor=4FC08D)
-
-**Backend, Mobile & Desktop**  
-![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933)
-![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB)
-![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=3DDC84)
-![iOS](https://img.shields.io/badge/iOS-161B22?style=flat-square&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=0e75b6)
-![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624)
-
-**Tools**  
-![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032)
-![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E)
+- **Portfolio:** [codex-sky.github.io/Portfolio][portfolio]
+- **Direct Email:** [work.skyfall@gmail.com][email]
+- **Telegram:** [@abu4x][telegram]
 
 ---
 
-### GitHub Activity
+### Tech Stack & Tools
+
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend & UI** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) ![Sass](https://img.shields.io/badge/Sass-161B22?style=flat-square&logo=sass&logoColor=CC6699) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwind-css&logoColor=38B2AC) ![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=7952B3) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vue.js&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF) |
+| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D) ![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white) |
+| **Mobile & Desktop** | ![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02569B) ![Electron](https://img.shields.io/badge/Electron-161B22?style=flat-square&logo=electron&logoColor=47848F) ![Tauri](https://img.shields.io/badge/Tauri-161B22?style=flat-square&logo=tauri&logoColor=FFC131) ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=3DDC84) ![iOS](https://img.shields.io/badge/iOS-161B22?style=flat-square&logo=apple&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=0e75b6) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) |
+| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639) ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E) |
+
+---
+
+### GitHub Stats & Daily Activity
 
 <div align="center">
 
@@ -68,4 +53,49 @@ I care deeply about the craft. Whether it's a fast interface, a reliable backend
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=codex-sky&background=0d1117&stroke=30363d&ring=0e75b6&fire=0e75b6&currStreakLabel=0e75b6&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="codex-sky streak" />
 
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=codex-sky&bg_color=0d1117&color=c9d1d9&line=0e75b6&point=ffffff&area=true&hide_border=false&border_color=30363d&custom_title=Daily%20Contribution%20Activity" alt="codex-sky daily activity graph" />
+
 </div>
+
+<!-- =====================================================================
+     CHEATSHEET — OSON TAHRIRLASH UCHUN (GitHub sahifasida ko'rinmaydi)
+     =====================================================================
+     1. FAOL LINKLAR (Pastdagi linkni o'zgartirsangiz, butun README da
+        avtomatik yangilanadi!):
+        - [portfolio] -> Portfolio saytingiz
+        - [email]     -> Elektron pochtangiz
+        - [telegram]  -> Shaxsiy Telegram
+        - [instagram] -> Shaxsiy Instagram
+
+     2. FREEZE QILINGAN LINKLAR (Kerak bo'lganda nusxalab tepaga qo'shing):
+        - Phone:
+          [![Phone](https://img.shields.io/badge/Phone-+998_XX_XXX_XX_XX-161B22?style=for-the-badge&logo=whatsapp&logoColor=0e75b6)][phone]
+          [phone]: tel:+998XXXXXXXXX
+
+        - Telegram Channel:
+          [![TG Channel](https://img.shields.io/badge/TG_Channel-@your_channel-161B22?style=for-the-badge&logo=telegram&logoColor=0e75b6)][tg_channel]
+          [tg_channel]: https://t.me/your_channel
+
+        - Instagram Channel:
+          [![IG Channel](https://img.shields.io/badge/IG_Channel-@your_channel-161B22?style=for-the-badge&logo=instagram&logoColor=0e75b6)][ig_channel]
+          [ig_channel]: https://instagram.com/your_channel
+
+        - LinkedIn:
+          [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abduxoliq-161B22?style=for-the-badge&logo=linkedin&logoColor=0e75b6)][linkedin]
+          [linkedin]: https://linkedin.com/in/your-username
+
+     3. TAJRIBA YILI:
+        - Coding boshlangan yil: 2021. Joriy yilga qarab "5+ years" ni yangilang.
+
+     4. RANGLAR (60 / 30 / 10):
+        - 60% Asosiy fon: #0d1117 / #161B22
+        - 30% Chegara/Matn: #30363d / #c9d1d9
+        - 10% Aksent: #0e75b6
+     ===================================================================== -->
+
+[portfolio]: https://codex-sky.github.io/Portfolio/
+[email]: mailto:work.skyfall@gmail.com
+[telegram]: https://t.me/abu4x
+[instagram]: https://instagram.com/codex.sky
