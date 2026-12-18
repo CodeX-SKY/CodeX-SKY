@@ -1,6 +1,6 @@
 <div align="center">
 
-# Abduxoliq
+# Abu Zair
 
 **Software Engineer — Building across Web, Mobile, Desktop & AI**
 
