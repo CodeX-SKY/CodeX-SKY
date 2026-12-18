@@ -2,7 +2,7 @@
 
 # Abduxoliq
 
-**Full Stack • Mobile (Android & iOS) • Desktop (Windows & Linux)**
+**Full Stack • AI Engineering • Mobile (Android & iOS) • Desktop (Windows & Linux)**
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=codex-sky&label=Profile%20views&color=0e75b6&style=flat" alt="codex-sky" />
@@ -19,11 +19,11 @@
 
 ### About Me
 
-I've been writing code since **2021** — **5+ years** of building software across **Web**, **Mobile (Android & iOS)**, and **Desktop (Windows & Linux)**.
+I've been writing code since **2021** — **5+ years** of building practical software across **Web**, **Mobile (Android & iOS)**, **Desktop (Windows & Linux)**, and **AI-powered workflows**.
 
 Between **2021 and 2023**, I worked intensively as a **Full Stack Web Developer**, learning how real products are designed, shipped, and maintained. After that, life threw some heavy chapters my way, which forced me to step back from GitHub and leave my public repositories quiet for a while.
 
-Now, I'm **starting fresh**—back at the keyboard with a clear mind and the same hunger to build things that actually matter. I care about clean architecture, solid engineering, and software that feels effortless to use.
+Now, I'm **starting fresh**—back at the keyboard with a clear mind and the same hunger to build things that actually matter. I care about clean architecture, solid engineering, and software that solves real business problems without unnecessary friction.
 
 - **Portfolio:** [codex-sky.github.io/Portfolio][portfolio]
 - **Direct Email:** [work.skyfall@gmail.com][email]
@@ -31,14 +31,25 @@ Now, I'm **starting fresh**—back at the keyboard with a clear mind and the sam
 
 ---
 
+### What I Build *(Ordered by Market Demand)*
+
+| Priority | Core System | Real-World Solutions |
+| :--- | :--- | :--- |
+| **01** | **Catalogs, Pricing Calculators & Commerce** | Mini-shops, food delivery platforms, B2B wholesale catalogs, auto-detailing & service price calculators, and real-estate floor-plan filters. |
+| **02** | **Booking, Scheduling & Lead Engines** | Appointment & calendar systems for clinics, dentistry, barbershops, learning center trial lessons, and daily property/equipment rentals. |
+| **03** | **Client Portals, LMS & Generators** | LMS course & student progress dashboards, digital product download hubs, automated estimate/invoice generators, and smart mini-vizitkas. |
+
+---
+
 ### Tech Stack & Tools
 
 | Category | Technologies |
 | :--- | :--- |
+| **AI & Automation** | ![OpenAI](https://img.shields.io/badge/OpenAI-161B22?style=flat-square&logo=openai&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Gemini_API-161B22?style=flat-square&logo=googlegemini&logoColor=0e75b6) ![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=1C3C3C) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E) ![n8n](https://img.shields.io/badge/n8n-161B22?style=flat-square&logo=n8n&logoColor=EA4B71) ![RAG & Agents](https://img.shields.io/badge/RAG_%26_AI_Agents-161B22?style=flat-square&logo=robotframework&logoColor=0e75b6) |
 | **Frontend & UI** | ![HTML5](https://img.shields.io/badge/HTML5-161B22?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-161B22?style=flat-square&logo=css3&logoColor=1572B6) ![Sass](https://img.shields.io/badge/Sass-161B22?style=flat-square&logo=sass&logoColor=CC6699) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-161B22?style=flat-square&logo=tailwind-css&logoColor=38B2AC) ![Bootstrap](https://img.shields.io/badge/Bootstrap-161B22?style=flat-square&logo=bootstrap&logoColor=7952B3) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![React](https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-161B22?style=flat-square&logo=nextdotjs&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-161B22?style=flat-square&logo=vue.js&logoColor=4FC08D) ![Vite](https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF) |
-| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D) ![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white) |
+| **Backend & Data** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express.js](https://img.shields.io/badge/Express.js-161B22?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-161B22?style=flat-square&logo=nestjs&logoColor=E0234E) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=009688) ![GraphQL](https://img.shields.io/badge/GraphQL-161B22?style=flat-square&logo=graphql&logoColor=E10098) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=4169E1) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![Redis](https://img.shields.io/badge/Redis-161B22?style=flat-square&logo=redis&logoColor=DC382D) ![Prisma](https://img.shields.io/badge/Prisma-161B22?style=flat-square&logo=prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=3ECF8E) ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=FFCA28) |
 | **Mobile & Desktop** | ![React Native](https://img.shields.io/badge/React_Native-161B22?style=flat-square&logo=react&logoColor=61DAFB) ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=02569B) ![Electron](https://img.shields.io/badge/Electron-161B22?style=flat-square&logo=electron&logoColor=47848F) ![Tauri](https://img.shields.io/badge/Tauri-161B22?style=flat-square&logo=tauri&logoColor=FFC131) ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=3DDC84) ![iOS](https://img.shields.io/badge/iOS-161B22?style=flat-square&logo=apple&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-161B22?style=flat-square&logo=windows&logoColor=0e75b6) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) |
-| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639) ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E) |
+| **DevOps & Tools** | ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Nginx](https://img.shields.io/badge/Nginx-161B22?style=flat-square&logo=nginx&logoColor=009639) ![Vercel](https://img.shields.io/badge/Vercel-161B22?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-161B22?style=flat-square&logo=cloudflare&logoColor=F38020) ![Playwright](https://img.shields.io/badge/Playwright-161B22?style=flat-square&logo=playwright&logoColor=2EAD33) ![VS Code](https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=007ACC) ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=FF6C37) ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=F24E1E) |
 
 ---
 
@@ -98,4 +109,4 @@ Now, I'm **starting fresh**—back at the keyboard with a clear mind and the sam
 [portfolio]: https://codex-sky.github.io/Portfolio/
 [email]: mailto:work.skyfall@gmail.com
 [telegram]: https://t.me/abu4x
-[instagram]: https://instagram.com/07zrv
+[instagram]: https://instagram.com/codex.sky
